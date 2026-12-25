@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wohnkompass.freshdesign.at">Visit the live site</a> ·
+  <a href="https://flatdrop.at">Visit the live site (now called FlatDrop)</a> ·
   <a href="https://github.com/SwitchmanPlay/wohnkompass-showcase">The bot behind it</a>
 </p>
 
